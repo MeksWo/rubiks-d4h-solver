@@ -1,0 +1,78 @@
+{
+  "totalMs": 61041,
+  "avg": 16.8,
+  "min": 15,
+  "max": 18,
+  "summary": [
+    {
+      "id": "i001",
+      "facelets": "FUBLURDLRFFDBRUBDRRBURFRLLLFUUFDFUBBRFBDLDLUDLRDBBLUDF",
+      "moves": 18,
+      "verified": true,
+      "solution": "B2 U2 D' B' D' F U B2 L2 U D L2 U R' D U2 F U'"
+    },
+    {
+      "id": "i002",
+      "facelets": "UDRDULDFDBBDFRUBBFLRLFFURLLDFURDRFURBLFULDUDFBBRBBLURL",
+      "moves": 16,
+      "verified": true,
+      "solution": "D' B R B' L2 R2 F' D B2 L R2 U2 F D F' D'"
+    },
+    {
+      "id": "i003",
+      "facelets": "BLULUDURDFRLBRUBRLRURDFUDLDRBLBDFBUDUFFFLBURBFDLFBDFLR",
+      "moves": 17,
+      "verified": true,
+      "solution": "L2 U' F' R U D R F' B' L' B2 D L B L2 F2 R'"
+    },
+    {
+      "id": "i004",
+      "facelets": "DUULURDRURDBDRFLURFUFLFBFDDLFFFDLBBBRFRDLBDUULBBRBLURL",
+      "moves": 16,
+      "verified": true,
+      "solution": "R2 U' F' B' U' R' L' B D' L2 D B2 D' B L' U2"
+    },
+    {
+      "id": "i005",
+      "facelets": "FBBFULFDDBURRRRFBUUFLRFULULUFDFDDRBBRLRLLBBRFDUDDBDLLU",
+      "moves": 18,
+      "verified": true,
+      "solution": "B F' L2 U2 B' R' U2 B' R B' F2 U' B2 D' R D L' U'"
+    },
+    {
+      "id": "i006",
+      "facelets": "LDDLULRRLUUBFRFFRLUUFFFLBDDLBRBDDUDDBBBRLRFUDRLUUBBFFR",
+      "moves": 15,
+      "verified": true,
+      "solution": "D R B' D' R2 U2 D' L2 F D' B2 U' R' B R'"
+    },
+    {
+      "id": "i007",
+      "facelets": "DRUBULFURUFBBRUURRDFBDFLRDLBBFDDULFUFRLBLRBLDLFRLBUFDD",
+      "moves": 18,
+      "verified": true,
+      "solution": "D B2 U' R F' D2 L F' U R' F' L B' U R L' D2 L2"
+    },
+    {
+      "id": "i008",
+      "facelets": "BLUDUDDBLULRRRRRRRRDFBFBFRUDUFUDFLLFUFBFLUBLLBBLDBUDFD",
+      "moves": 17,
+      "verified": true,
+      "solution": "B D2 F L D L D2 B2 U2 D' L' R' D B' D' B L'"
+    },
+    {
+      "id": "i009",
+      "facelets": "FLRLULLLLUUBRRUDDUDFFUFDFRBUBRRDBFBBRBBFLFLFRUDDRBDLUD",
+      "moves": 17,
+      "verified": true,
+      "solution": "B R L' B2 L2 D F B2 U' R2 D' B2 R D' U F L2"
+    },
+    {
+      "id": "i010",
+      "facelets": "FFBFULBRULUDDRFLBFRDBBFLBLDDFFUDURRDLDUDLLURRLUURBBRBF",
+      "moves": 16,
+      "verified": true,
+      "solution": "R2 U2 F2 L2 D2 F2 L R' F2 U R' B' F' L U' R2"
+    }
+  ]
+}
